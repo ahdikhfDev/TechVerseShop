@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+    <rect width="800" height="600" fill="#101010"/>
+    
+    <circle cx="760" cy="40" r="190" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="30"/>
+    <circle cx="60" cy="560" r="160" fill="#D9F36A" opacity=".12"/>
+  
+    <g opacity=".08" stroke="#FFFFFF" stroke-width="1">
+      <line x1="0" y1="0" x2="0" y2="600"/><line x1="100" y1="0" x2="100" y2="600"/><line x1="200" y1="0" x2="200" y2="600"/><line x1="300" y1="0" x2="300" y2="600"/><line x1="400" y1="0" x2="400" y2="600"/><line x1="500" y1="0" x2="500" y2="600"/><line x1="600" y1="0" x2="600" y2="600"/><line x1="700" y1="0" x2="700" y2="600"/><line x1="800" y1="0" x2="800" y2="600"/>
+      <line x1="0" y1="0" x2="800" y2="0"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="500" x2="800" y2="500"/><line x1="0" y1="600" x2="800" y2="600"/>
+    </g>
+    <g transform="translate(52 44)">
+    <rect width="30" height="30" rx="8" fill="#C60108"/>
+    <path d="M18 4 8 17h5l-1 9 10-13h-5l1-9Z" fill="#fff"/>
+    <text x="42" y="20" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="2">TECHVERSE</text>
+  </g>
+    <g transform="translate(430 150) rotate(-4)">
+    <rect width="310" height="290" rx="18" fill="#fff" stroke="rgba(16,16,16,.12)"/>
+    <rect width="310" height="34" rx="18" fill="#101010"/>
+    <rect y="16" width="310" height="18" fill="#101010"/>
+    <circle cx="18" cy="17" r="4" fill="#C60108"/><circle cx="32" cy="17" r="4" fill="#D9F36A"/><circle cx="46" cy="17" r="4" fill="rgba(255,255,255,.35)"/>
+    <rect x="18" y="52" width="72" height="220" rx="10" fill="#F4F4F6"/>
+    <rect x="108" y="52" width="184" height="90" rx="10" fill="#2A2A2E"/>
+    <rect x="108" y="156" width="86" height="116" rx="10" fill="#101010"/>
+    <rect x="206" y="156" width="86" height="52" rx="10" fill="#C60108"/>
+    <rect x="206" y="220" width="86" height="52" rx="10" fill="#F4F4F6"/>
+    <rect x="120" y="70" width="90" height="10" rx="5" fill="rgba(16,16,16,.18)"/>
+    <rect x="120" y="90" width="130" height="7" rx="3.5" fill="rgba(16,16,16,.12)"/>
+    <rect x="120" y="106" width="100" height="7" rx="3.5" fill="rgba(16,16,16,.12)"/>
+    <rect x="120" y="176" width="50" height="7" rx="3.5" fill="rgba(255,255,255,.5)"/>
+    <rect x="120" y="192" width="34" height="7" rx="3.5" fill="rgba(255,255,255,.3)"/>
+    <rect x="218" y="170" width="50" height="7" rx="3.5" fill="rgba(255,255,255,.8)"/>
+    <rect x="218" y="240" width="30" height="7" rx="3.5" fill="rgba(16,16,16,.2)"/>
+  </g>
+    <text x="52" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#D9F36A">NOTION WORKSPACE</text>
+    <text x="52" y="480" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF">Founder OS</text>
+    <rect x="52" y="552" width="86" height="3" rx="1.5" fill="#D9F36A"/>
+    <text x="150" y="558" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#FFFFFF" opacity=".5">TECHVERSE / TEMPLATE</text>
+  </svg>

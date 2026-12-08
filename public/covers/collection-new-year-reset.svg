@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+    <rect width="1200" height="800" fill="#EADFCB"/>
+    <circle cx="1010" cy="130" r="300" fill="#C60108" opacity=".9"/>
+    <circle cx="1010" cy="130" r="190" fill="#EADFCB" opacity=".55"/>
+    <circle cx="180" cy="720" r="260" fill="#C60108" opacity=".18"/>
+    <g opacity=".1" stroke="#101010" stroke-width="1">
+      <line x1="0" y1="0" x2="0" y2="800"/><line x1="100" y1="0" x2="100" y2="800"/><line x1="200" y1="0" x2="200" y2="800"/><line x1="300" y1="0" x2="300" y2="800"/><line x1="400" y1="0" x2="400" y2="800"/><line x1="500" y1="0" x2="500" y2="800"/><line x1="600" y1="0" x2="600" y2="800"/><line x1="700" y1="0" x2="700" y2="800"/><line x1="800" y1="0" x2="800" y2="800"/><line x1="900" y1="0" x2="900" y2="800"/><line x1="1000" y1="0" x2="1000" y2="800"/><line x1="1100" y1="0" x2="1100" y2="800"/>
+      <line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="100" x2="1200" y2="100"/><line x1="0" y1="200" x2="1200" y2="200"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="400" x2="1200" y2="400"/><line x1="0" y1="500" x2="1200" y2="500"/><line x1="0" y1="600" x2="1200" y2="600"/><line x1="0" y1="700" x2="1200" y2="700"/>
+    </g>
+    <g transform="translate(72 84)">
+      <rect width="46" height="46" rx="12" fill="#C60108"/>
+      <path d="M28 7 12 27h8l-2 14 16-20h-8l2-14Z" fill="#fff"/>
+    </g>
+    <text x="72" y="560" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#101010" opacity=".55">RAPIKAN CARA KERJA</text>
+    <text x="72" y="640" font-family="Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#101010">New Year Reset</text>
+    
+    <text x="72" y="760" font-family="Arial, sans-serif" font-size="14" fill="#101010" opacity=".5">TechVerse · koleksi kurasi</text>
+  </svg>

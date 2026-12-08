@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --color-brand: #c60108;
+  --color-brand-dark: #9c0106;
+  --color-brand-soft: #fde9ea;
+  --color-ink: #101010;
+  --color-ink-soft: #26262b;
+  --color-muted: #6b6b70;
+  --color-mist: #f4f4f6;
+  --color-line: #e2e2e6;
+  --color-cream: #faf7f0;
+  --color-lime: #d9f36a;
+  --color-sand: #f0e7d8;
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: #fff;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (min-width: 768px) {
+    padding-inline: 1.75rem;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility balance {
+  text-wrap: balance;
+}
+
+@utility surface {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 1.25rem;
+}
+
+.prose-tv {
+  color: #3c3c41;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.prose-tv h2 {
+  color: var(--color-ink);
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.6rem;
+}
+.prose-tv h3 {
+  color: var(--color-ink);
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+.prose-tv p {
+  margin-bottom: 1rem;
+}
+.prose-tv ul,
+.prose-tv ol {
+  margin: 0 0 1rem 1.25rem;
+  padding: 0;
+}
+.prose-tv ul {
+  list-style: disc;
+}
+.prose-tv ol {
+  list-style: decimal;
+}
+.prose-tv li {
+  margin-bottom: 0.4rem;
+}
+.prose-tv strong {
+  color: var(--color-ink);
+}
+
+.stripe-bg {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(16, 16, 16, 0.06) 0,
+    rgba(16, 16, 16, 0.06) 1px,
+    transparent 1px,
+    transparent 7px
+  );
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}

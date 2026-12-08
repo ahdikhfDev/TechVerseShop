@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+    <rect width="800" height="600" fill="#EADFCB"/>
+    
+    <circle cx="760" cy="40" r="190" fill="none" stroke="#101010" stroke-opacity=".08" stroke-width="30"/>
+    <circle cx="60" cy="560" r="160" fill="#C60108" opacity=".12"/>
+  
+    <g opacity=".08" stroke="#101010" stroke-width="1">
+      <line x1="0" y1="0" x2="0" y2="600"/><line x1="100" y1="0" x2="100" y2="600"/><line x1="200" y1="0" x2="200" y2="600"/><line x1="300" y1="0" x2="300" y2="600"/><line x1="400" y1="0" x2="400" y2="600"/><line x1="500" y1="0" x2="500" y2="600"/><line x1="600" y1="0" x2="600" y2="600"/><line x1="700" y1="0" x2="700" y2="600"/><line x1="800" y1="0" x2="800" y2="600"/>
+      <line x1="0" y1="0" x2="800" y2="0"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="500" x2="800" y2="500"/><line x1="0" y1="600" x2="800" y2="600"/>
+    </g>
+    <g transform="translate(52 44)">
+    <rect width="30" height="30" rx="8" fill="#C60108"/>
+    <path d="M18 4 8 17h5l-1 9 10-13h-5l1-9Z" fill="#fff"/>
+    <text x="42" y="20" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#101010" letter-spacing="2">TECHVERSE</text>
+  </g>
+    <g transform="translate(420 135) rotate(2)">
+    <rect width="320" height="300" rx="18" fill="#101010"/>
+    <rect x="16" y="16" width="288" height="160" rx="12" fill="#D8C9AE"/>
+    <circle cx="144" cy="96" r="34" fill="#C60108"/>
+    <path d="M136 82v28l24-14-24-14Z" fill="#fff"/>
+    <rect x="16" y="192" width="288" height="10" rx="5" fill="#C60108" opacity=".85"/>
+    <rect x="16" y="192" width="180" height="10" rx="5" fill="#D9F36A"/>
+    <text x="16" y="228" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff">MODUL 03 · HANDOFF</text>
+    <rect x="16" y="242" width="200" height="7" rx="3.5" fill="rgba(255,255,255,.25)"/>
+    <rect x="16" y="258" width="150" height="7" rx="3.5" fill="rgba(255,255,255,.15)"/>
+    <circle cx="282" cy="252" r="17" fill="rgba(255,255,255,.1)"/>
+    <path d="M278 245v14l11-7-11-7Z" fill="#fff"/>
+  </g>
+    <text x="52" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#C60108">COURSE · 9 LESSON</text>
+    <text x="52" y="480" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#101010">Design System</text><text x="52" y="524" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#101010">dari Nol</text>
+    <rect x="52" y="552" width="86" height="3" rx="1.5" fill="#C60108"/>
+    <text x="150" y="558" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#101010" opacity=".5">TECHVERSE / COURSE</text>
+  </svg>
