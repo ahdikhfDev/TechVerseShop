@@ -35,12 +35,12 @@ Next.js + worker (systemd)  ──►  PostgreSQL :5432
 
 ```dotenv
 NODE_ENV=production
-APP_BASE_URL=https://techverse.example
+APP_BASE_URL=https://dwikuntorotech.example
 PORT=3000
 
-DATABASE_URL=postgresql://techverse:***@127.0.0.1:5432/techverse
+DATABASE_URL=postgresql://dwikuntorotech:***@127.0.0.1:5432/techverse
 SESSION_SECRET=              # 32+ byte acak
-SEED_ADMIN_EMAIL=admin@techverse.example
+SEED_ADMIN_EMAIL=admin@techdwikuntoro.example
 SEED_ADMIN_PASSWORD=          # hanya saat seed, lalu kosongkan
 
 MIDTRANS_IS_PRODUCTION=true
@@ -54,14 +54,14 @@ R2_SECRET_ACCESS_KEY=
 R2_PUBLIC_BASE_URL=           # hanya untuk preview publik
 
 RESEND_API_KEY=
-EMAIL_FROM="TechVerse <hello@techverse.example>"
+EMAIL_FROM="TechDwiKuntoro <hello@techdwikuntoro.example>"
 
 CRON_SECRET=                  # endpoint internal development
 LOG_LEVEL=info
 BACKUP_DIR=/var/backups/techverse
 ```
 
-Simpan di `/etc/techverse/techverse.env`, permission `600`, owner service. Jangan pernah commit.
+Simpan di `/etc/techdwikuntoro/techdwikuntoro.env`, permission `600`, owner service. Jangan pernah commit.
 
 ## Build and release
 
@@ -90,19 +90,19 @@ Aturan:
 
 ## systemd
 
-**App** (`/etc/systemd/system/techverse.service`):
+**App** (`/etc/systemd/system/techdwikuntoro.service`):
 
 ```ini
 [Unit]
-Description=TechVerse Next.js
+Description=TechDwiKuntoro Next.js
 After=network.target postgresql.service
 
 [Service]
 Type=simple
-User=techverse
-Group=techverse
-WorkingDirectory=/opt/techverse
-EnvironmentFile=/etc/techverse/techverse.env
+User=techdwikuntoro
+Group=techdwikuntoro
+WorkingDirectory=/opt/techdwikuntoro
+EnvironmentFile=/etc/techdwikuntoro/techdwikuntoro.env
 ExecStart=/usr/bin/node .next/standalone/server.js
 Restart=always
 RestartSec=3
@@ -110,15 +110,15 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/var/log/techverse /var/backups/techverse
-StandardOutput=append:/var/log/techverse/app.log
-StandardError=append:/var/log/techverse/app.log
+ReadWritePaths=/var/log/techverse /var/backups/techdwikuntoro
+StandardOutput=append:/var/log/techdwikuntoro/app.log
+StandardError=append:/var/log/techdwikuntoro/app.log
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-**Worker** (`techverse-worker.service`): `ExecStart=/usr/bin/node scripts/worker.js`, unit sama. Worker hanya satu instance; jangan scale horizontal tanpa lock DB.
+**Worker** (`techdwikuntoro-worker.service`): `ExecStart=/usr/bin/node scripts/worker.js`, unit sama. Worker hanya satu instance; jangan scale horizontal tanpa lock DB.
 
 ## Caddy
 
@@ -142,15 +142,15 @@ techverse.example {
 }
 ```
 
-- Webhook Midtrans: `https://techverse.example/api/webhooks/midtrans`.
+- Webhook Midtrans: `https://techdwikuntoro.example/api/webhooks/midtrans`.
 - Jangan mengekspos port 3000/5432.
 - Preview publik boleh dari domain R2/CDN terpisah; file produk tidak.
 
 ## PostgreSQL
 
 ```bash
-sudo -u postgres createuser techverse --pwprompt
-sudo -u postgres createdb techverse -O techverse
+sudo -u postgres createuser techdwikuntoro --pwprompt
+sudo -u postgres createdb techdwikuntoro -O techverse
 ```
 
 - `listen_addresses = 'localhost'`; autentikasi scram.
@@ -158,17 +158,17 @@ sudo -u postgres createdb techverse -O techverse
 - Backup harian 02:00:
 
 ```bash
-pg_dump -Fc techverse > /var/backups/techverse/techverse-$(date +%F).dump
+pg_dump -Fc techverse > /var/backups/techdwikuntoro/techdwikuntoro-$(date +%F).dump
 ```
 
 - Enkripsi dengan `age`/`gpg`, unggah ke object storage, retensi 30 harian + 12 bulanan.
-- Restore drill bulanan: `pg_restore -d techverse_test`, jalankan app, cek 5 order terakhir.
+- Restore drill bulanan: `pg_restore -d techdwikuntoro_test`, jalankan app, cek 5 order terakhir.
 - `pg_dump` bukan WAL archiving; RPO 24 jam. Jika perlu RPO rendah, tambah WAL archiving (fase 2).
 
 ## Cloudflare R2
 
 - Bucket private; public access mati.
-- CORS: hanya `https://techverse.example`, metode `GET,PUT,HEAD`, header `Content-Type`.
+- CORS: hanya `https://techdwikuntoro.example`, metode `GET,PUT,HEAD`, header `Content-Type`.
 - Lifecycle: hapus multipart tidak selesai setelah 1 hari; file yatim > 24 jam dibersihkan job.
 - API token khusus server, izin minimal untuk bucket itu.
 - Preview publik disimpan di bucket/CDN terpisah, bukan bucket produk.
@@ -193,7 +193,7 @@ pg_dump -Fc techverse > /var/backups/techverse/techverse-$(date +%F).dump
 ## Monitoring and logs
 
 - Uptime check `/api/health` tiap 5 menit (DB, storage, worker heartbeat).
-- Log app/worker di `/var/log/techverse/`, logrotate 14 hari.
+- Log app/worker di `/var/log/techdwikuntoro/`, logrotate 14 hari.
 - Alert: health gagal 3×, DB > 80% disk, backup gagal, email failed > 10/jam, orphan payment baru, R2 error.
 - Tidak ada APM berbayar; tambah Sentry fase 2 bila perlu.
 - Dashboard admin "Perlu tindakan" adalah alat operasional harian.
