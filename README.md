@@ -1,12 +1,12 @@
-# TechVerseShop
+# DwiKuntoroTech
 
 **TechVerse — Discover. Shop. Upgrade.** Toko produk digital lengkap untuk desainer, developer, dan kreator Indonesia: katalog terkurasi, checkout tamu maupun akun, pembayaran Midtrans, pengiriman file privat, lisensi software, langganan All-Access, course dengan progres, dan admin panel operasional.
 
-> Repo ini bernama **TechVerseShop**; brand produk yang dipakai di aplikasi adalah **TechVerse**. Nama, logo, warna, dan konten toko bisa diganti tanpa mengubah alur bisnis. Dokumen perencanaan lengkap ada di [`docs/planning`](docs/planning).
+> Repo ini bernama **DwiKuntoroTech**; brand produk yang dipakai di aplikasi adalah **DwiKuntoroTech**. Nama, logo, warna, dan konten toko bisa diganti tanpa mengubah alur bisnis. Dokumen perencanaan lengkap ada di [`docs/planning`](docs/planning).
 
 Status: **MVP lengkap, berjalan lokal, siap diuji dengan mode demo.** Integrasi Midtrans, Cloudflare R2, dan Resend sudah diimplementasikan lewat adapter; tinggal mengisi kredensial untuk mode live. Bukti implementasi dan hal yang belum diuji ada di [`docs/acceptance.md`](docs/acceptance.md).
 
-![Beranda TechVerse](docs/screenshots/home.png)
+![Beranda DwiKuntoroTech](docs/screenshots/home.png)
 
 ## Daftar isi
 
@@ -40,7 +40,7 @@ Produk digital sering dijual lewat file yang ditempel di Google Drive, link publ
 - admin tidak punya satu tempat untuk pesanan, refund, kupon, dan laporan;
 - pembeli tamu dipaksa membuat akun, atau sebaliknya akun tidak terhubung ke pembelian.
 
-TechVerseShop menyelesaikan itu dengan satu jalur yang konsisten:
+DwiKuntoroTech menyelesaikan itu dengan satu jalur yang konsisten:
 
 ```text
 Lihat katalog → tambah ke cart → checkout (tamu/akun) → bayar via Midtrans
