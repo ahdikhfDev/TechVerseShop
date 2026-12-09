@@ -4,7 +4,7 @@
 
 Referensi: screenshot `Best Laptop Accessories - Tech Gadgets.jpg` (TechDwiKuntoro). Tidak ada file Figma atau token resmi; nilai di bawah diambil dari sampel warna gambar dan pengamatan layout.
 
-**Yang dipertahankan:** nama/logo TechVerse, tagline, header dua baris, search besar, bar kategori pil, hero merah, kartu kategori bulat, grid produk, strip jaminan, kartu editorial, banner promo + newsletter, footer jaminan/sosial.
+**Yang dipertahankan:** nama/logo TechDwiKuntoro, tagline, header dua baris, search besar, bar kategori pil, hero merah, kartu kategori bulat, grid produk, strip jaminan, kartu editorial, banner promo + newsletter, footer jaminan/sosial.
 
 **Yang diadaptasi:** semua istilah pengiriman fisik diganti akses digital; kartu produk menampilkan kind/format dan jumlah Terjual; tombol "Shop Now" menjadi "Jelajahi Katalog" atau "Beli Sekarang".
 
