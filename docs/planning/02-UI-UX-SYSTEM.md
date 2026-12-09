@@ -2,7 +2,7 @@
 
 ## Design source
 
-Referensi: screenshot `Best Laptop Accessories - Tech Gadgets.jpg` (TechVerse). Tidak ada file Figma atau token resmi; nilai di bawah diambil dari sampel warna gambar dan pengamatan layout.
+Referensi: screenshot `Best Laptop Accessories - Tech Gadgets.jpg` (TechDwiKuntoro). Tidak ada file Figma atau token resmi; nilai di bawah diambil dari sampel warna gambar dan pengamatan layout.
 
 **Yang dipertahankan:** nama/logo TechVerse, tagline, header dua baris, search besar, bar kategori pil, hero merah, kartu kategori bulat, grid produk, strip jaminan, kartu editorial, banner promo + newsletter, footer jaminan/sosial.
 
