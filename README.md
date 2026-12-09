@@ -1,4 +1,4 @@
-# DwiKuntoroTech
+# TechDwiKuntoro
 
 **TechVerse — Discover. Shop. Upgrade.** Toko produk digital lengkap untuk desainer, developer, dan kreator Indonesia: katalog terkurasi, checkout tamu maupun akun, pembayaran Midtrans, pengiriman file privat, lisensi software, langganan All-Access, course dengan progres, dan admin panel operasional.
 
