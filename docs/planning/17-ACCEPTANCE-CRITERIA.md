@@ -5,7 +5,7 @@ Daftar selesai untuk MVP. Centang hanya setelah terbukti di build yang sama deng
 ## Product & design
 
 - [ ] Home mempertahankan struktur referensi: header dua baris, search, kategori pil, hero merah, kategori, trending, trust strip, editorial, promo/newsletter, footer.
-- [ ] Logo/nama TechVerse dan tagline "Discover. Shop. Upgrade." tampil.
+- [ ] Logo/nama TechDwiKuntoro dan tagline "Discover. Shop. Upgrade." tampil.
 - [ ] Warna utama `#C60108`, ink `#101010`, latar `#F4F4F6`; tidak ada warna aksen baru.
 - [ ] Judul memakai Poppins, body Inter; harga `Rp149.000`.
 - [ ] Tidak ada klaim "gratis", "terjual 10rb", atau rating fiktif.

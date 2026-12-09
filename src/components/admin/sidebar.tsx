@@ -81,7 +81,7 @@ export function AdminSidebar({
       <div className="flex h-16 items-center gap-2.5 border-b border-line px-5">
         <LogoMark className="size-8 rounded-[10px]" />
         <div>
-          <p className="font-display text-[16px] font-bold leading-none tracking-tight">TechVerse</p>
+          <p className="font-display text-[16px] font-bold leading-none tracking-tight">TechDwiKuntoro</p>
           <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-muted">Admin</p>
         </div>
       </div>

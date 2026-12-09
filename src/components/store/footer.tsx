@@ -14,7 +14,7 @@ const columns = [
     ],
   },
   {
-    title: "TechVerse",
+    title: "TechDwiKuntoro",
     links: [
       { label: "Tentang kami", href: "/tentang" },
       { label: "Bantuan & kontak", href: "/bantuan" },
@@ -102,7 +102,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-[11.5px] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} TechVerse. Semua hak dilindungi.</p>
+          <p>© {new Date().getFullYear()} TechDwiKuntoro. Semua hak dilindungi.</p>
           <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>Jakarta, Indonesia</span>
             <span className="hidden sm:inline">·</span>
