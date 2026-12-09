@@ -27,7 +27,8 @@
     "check": "npm run typecheck && npm run lint && npm run test",
     "postinstall": "prisma generate",
     "demo:screens": "node scripts/screenshots.mjs",
-    "e2e:smoke": "node scripts/e2e-check.mjs"
+    "e2e:smoke": "node scripts/e2e-check.mjs",
+    "brand:rename": "node scripts/rename-brand.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1186.0",

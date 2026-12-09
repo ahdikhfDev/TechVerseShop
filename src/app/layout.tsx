@@ -18,9 +18,10 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.APP_BASE_URL ?? "http://localhost:3001"),
+  applicationName: "TechDwiKuntoro",
   title: {
-    default: "TechVerse — Discover. Shop. Upgrade.",
-    template: "%s · TechVerse",
+    default: "TechDwiKuntoro — Discover. Shop. Upgrade.",
+    template: "%s · TechDwiKuntoro",
   },
   description:
     "Toko produk digital untuk desainer, developer, dan kreator Indonesia. Template, course, software, dan bundle yang dikurasi manual.",
@@ -31,20 +32,21 @@ export const metadata: Metadata = {
     "software",
     "bundle",
     "UI kit",
-    "TechVerse",
+    "TechDwiKuntoro",
   ],
+  manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
     locale: "id_ID",
-    siteName: "TechVerse",
-    title: "TechVerse — Discover. Shop. Upgrade.",
+    siteName: "TechDwiKuntoro",
+    title: "TechDwiKuntoro — Discover. Shop. Upgrade.",
     description:
       "Template, course, software, dan bundle yang dikurasi untuk kreator Indonesia.",
     images: ["/og.svg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TechVerse — Discover. Shop. Upgrade.",
+    title: "TechDwiKuntoro — Discover. Shop. Upgrade.",
     description: "Aset digital yang siap dipakai. Akses instan setelah bayar.",
     images: ["/og.svg"],
   },

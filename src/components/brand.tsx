@@ -26,7 +26,11 @@ export function Brand({
   compact?: boolean;
 }) {
   return (
-    <Link href="/" className={cn("group flex items-center gap-2.5", className)} aria-label="TechVerse">
+    <Link
+      href="/"
+      className={cn("group flex items-center gap-2.5", className)}
+      aria-label="TechDwiKuntoro"
+    >
       <LogoMark />
       <span className="flex flex-col leading-none">
         <span
@@ -35,7 +39,7 @@ export function Brand({
             inverted ? "text-white" : "text-ink",
           )}
         >
-          TechVerse
+          TechDwiKuntoro
         </span>
         {compact ? null : (
           <span
